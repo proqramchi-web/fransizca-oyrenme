@@ -1,0 +1,5 @@
+- [project-structure](project-structure.md) — Initial analysis and plan for splitting index.html data into separate files
+- [data-files-created](data-files-created.md) — Data JSON structures created in data/ directory  
+- [progress-module](progress-module.md) — js/progress.js module created with mergeUserProgress, hasContentManagerAccess, and createProgressHelpers
+- [tests-preservation-notes](tests-preservation-notes.md) — Test compatibility notes and index.html integration needed
+- [project-complete](project-complete.md) — Final status and verification of reorganization

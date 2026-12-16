@@ -1,0 +1,17 @@
+{
+  "version": "1.0",
+  "lessonsCompleted": [],
+  "userProgress": {
+    "xp": 0,
+    "completedLessonIds": [],
+    "bestScores": {},
+    "lessonQuizScores": {},
+    "verbQuizScores": {},
+    "unitQuizScores": {},
+    "delfBestScores": {}
+  },
+  "meta": {
+    "totalTests": 0,
+    "lastUpdated": ""
+  }
+}
